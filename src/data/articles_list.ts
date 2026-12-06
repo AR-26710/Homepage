@@ -6,6 +6,11 @@ export const articleCategories: ArticleCategory[] = [
     "url": "https://blog.xuezero.com/archives",
     "articles": [
       {
+        "title": "GitHub CLI 实用指南：从创建 PR 到 Squash 合并的规范流程",
+        "url": "https://blog.xuezero.com/archives/github-cli-practical-guide",
+        "time": "2026/12/01"
+      },
+      {
         "title": "修复 Halo Pro 注册页邮箱验证码 ALTCHA 失效的完整排查记录",
         "url": "https://blog.xuezero.com/archives/3eGBwBGN",
         "time": "2026/11/22"
@@ -24,11 +29,6 @@ export const articleCategories: ArticleCategory[] = [
         "title": "手机在车上消失的一夜：一次完整的找回复盘",
         "url": "https://blog.xuezero.com/archives/lost-phone-tracking-notes",
         "time": "2026/10/19"
-      },
-      {
-        "title": "记一次 Halo 后台界面突然变成英文：一场浏览器缓存引发的假故障",
-        "url": "https://blog.xuezero.com/archives/halo-console-ui-lang-english-cache",
-        "time": "2026/10/16"
       }
     ]
   },
@@ -68,6 +68,11 @@ export const articleCategories: ArticleCategory[] = [
     "url": "https://blog.xuezero.com/categories/record",
     "articles": [
       {
+        "title": "GitHub CLI 实用指南：从创建 PR 到 Squash 合并的规范流程",
+        "url": "https://blog.xuezero.com/archives/github-cli-practical-guide",
+        "time": "2026/12/01"
+      },
+      {
         "title": "修复 Halo Pro 注册页邮箱验证码 ALTCHA 失效的完整排查记录",
         "url": "https://blog.xuezero.com/archives/3eGBwBGN",
         "time": "2026/11/22"
@@ -86,11 +91,6 @@ export const articleCategories: ArticleCategory[] = [
         "title": "手机在车上消失的一夜：一次完整的找回复盘",
         "url": "https://blog.xuezero.com/archives/lost-phone-tracking-notes",
         "time": "2026/10/19"
-      },
-      {
-        "title": "记一次 Halo 后台界面突然变成英文：一场浏览器缓存引发的假故障",
-        "url": "https://blog.xuezero.com/archives/halo-console-ui-lang-english-cache",
-        "time": "2026/10/16"
       }
     ]
   },
