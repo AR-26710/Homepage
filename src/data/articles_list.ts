@@ -6,6 +6,16 @@ export const articleCategories: ArticleCategory[] = [
     "url": "https://blog.xuezero.com/archives",
     "articles": [
       {
+        "title": "无名太空狂想 | 流萤•末光",
+        "url": "https://blog.xuezero.com/archives/80198128",
+        "time": "2026/12/12"
+      },
+      {
+        "title": "插件开发踩坑：Console 路由名冲突导致 Halo Pro 商城订阅页空白",
+        "url": "https://blog.xuezero.com/archives/wCDHItGx",
+        "time": "2026/12/08"
+      },
+      {
         "title": "GitHub CLI 实用指南：从创建 PR 到 Squash 合并的规范流程",
         "url": "https://blog.xuezero.com/archives/github-cli-practical-guide",
         "time": "2026/12/01"
@@ -19,16 +29,6 @@ export const articleCategories: ArticleCategory[] = [
         "title": "为 Halo 主题开发适配本地开发模式",
         "url": "https://blog.xuezero.com/archives/wz3hMNo5",
         "time": "2026/11/18"
-      },
-      {
-        "title": "Halo 主题开发：为访客评论适配 Gravatar 头像",
-        "url": "https://blog.xuezero.com/archives/3xcGTW7N",
-        "time": "2026/11/03"
-      },
-      {
-        "title": "手机在车上消失的一夜：一次完整的找回复盘",
-        "url": "https://blog.xuezero.com/archives/lost-phone-tracking-notes",
-        "time": "2026/10/19"
       }
     ]
   },
@@ -68,6 +68,11 @@ export const articleCategories: ArticleCategory[] = [
     "url": "https://blog.xuezero.com/categories/record",
     "articles": [
       {
+        "title": "插件开发踩坑：Console 路由名冲突导致 Halo Pro 商城订阅页空白",
+        "url": "https://blog.xuezero.com/archives/wCDHItGx",
+        "time": "2026/12/08"
+      },
+      {
         "title": "GitHub CLI 实用指南：从创建 PR 到 Squash 合并的规范流程",
         "url": "https://blog.xuezero.com/archives/github-cli-practical-guide",
         "time": "2026/12/01"
@@ -86,11 +91,6 @@ export const articleCategories: ArticleCategory[] = [
         "title": "Halo 主题开发：为访客评论适配 Gravatar 头像",
         "url": "https://blog.xuezero.com/archives/3xcGTW7N",
         "time": "2026/11/03"
-      },
-      {
-        "title": "手机在车上消失的一夜：一次完整的找回复盘",
-        "url": "https://blog.xuezero.com/archives/lost-phone-tracking-notes",
-        "time": "2026/10/19"
       }
     ]
   },
@@ -161,6 +161,11 @@ export const articleCategories: ArticleCategory[] = [
     "title": "资讯",
     "url": "https://blog.xuezero.com/categories/information",
     "articles": [
+      {
+        "title": "无名太空狂想 | 流萤•末光",
+        "url": "https://blog.xuezero.com/archives/80198128",
+        "time": "2026/12/12"
+      },
       {
         "title": "角色介绍 | 流萤",
         "url": "https://blog.xuezero.com/archives/53697072",
